@@ -1,0 +1,11 @@
+Changed values in BP_PlayerElia & PDA_CharacterMovement_Yana
+
+MaxWalkSpeed - 300
+WalkAcceleration - 500
+JumpZVelocity(Height) - 500
+
+BP_PlayerElia -> SetPlayerDataFromPDA
+Jump height -> 2
+	       800
+	       50
+
