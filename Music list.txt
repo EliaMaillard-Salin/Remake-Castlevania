@@ -1,0 +1,24 @@
+Garden level - Garden lvl music
+	     - Ambience music for forest and some horror sfx
+	     - Fountain
+	     - Blood well, drinking from blood well (VA maybe for the drinking)
+	     - Gate opening, lock cracking from the crossbow
+ 	     - Graveyard ambience, clock ticking for the clocktower
+	     - Ammo collecting
+  	     - Sword ambience, taking the sword (sfx is not needed if there is a cutscene)
+  	     - Door opening at the end (before bridge)
+ 	     - Water sfx maybe
+	     - Near the castle, ambience music changes, add more horror and finally door opening of the castle
+
+Castle interior - Castle interior music
+		- Some ambience music
+		- auditory hallucinations for the artworks
+		- Corridor music [different from the castle interior]
+		- Breakable wall
+		- Door opening
+
+Castle interior 2nd part - Parkour section has different ambience music
+			 - Platform has a ticking sound and a disappearance sound
+   			 - There is a small room underground which has a different ambience music
+			 - Chandelier swinging sound
+			 - Last 2 rooms has different ambience music and last room is the boss fight (if we are able to) so put a different one for the boss fight too
